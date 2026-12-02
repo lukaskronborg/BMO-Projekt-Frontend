@@ -55,7 +55,7 @@ KITscoreBtn.addEventListener("click", function() {
 });
 
 
-//Fetch ny anbefaling
+//Fetch ny anbefalingg
 const anbefalingKnap = document.querySelector("#sendAnbefalingBtn");
 
 anbefalingKnap.addEventListener("click", function() {
