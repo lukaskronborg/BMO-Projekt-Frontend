@@ -53,3 +53,30 @@ KITscoreBtn.addEventListener("click", function() {
             resultat.innerText = "Din KIT-score er: " + data.kit_score;
         });
 });
+
+
+//Fetch ny anbefaling
+const anbefalingKnap = document.querySelector("#sendAnbefalingBtn");
+
+anbefalingKnap.addEventListener("click", function() {
+    const navn = document.querySelector("#navn").value;
+    const by = document.querySelector("#by").value;
+    const kommentar = document.querySelector("#kommentar").value;
+
+    fetch("http://localhost:3000/nyAnbefaling/", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            navn: navn,
+            by: by,
+            kommentar: kommentar
+        })
+    })
+        .then(response => response.text())
+        .then(data => {
+            const resultat = document.querySelector("#anbefalingResultat");
+            resultat.innerText = data;
+        });
+});
