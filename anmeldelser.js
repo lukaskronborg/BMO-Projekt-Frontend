@@ -1,16 +1,64 @@
-async function getInstagramPost() {
+fetch("http://localhost:3000/instaPosts")
+    .then(response => response.json())
+    .then(instaResults => {
 
-    const postUrl = "https://www.instagram.com/p/ClofDwOMvim/";
+        const postList = document.querySelector("#instaPostsListe");
 
-    const response = await fetch(
-        `http://localhost:3000/instagramPost?url=${encodeURIComponent(postUrl)}`
-    );
+        for (let i = 0; i < instaResults.length; i++) {
 
-    const data = await response.json();
+            const instaObjects = document.createElement("li");
 
-    document.querySelector("#instagramPost").innerHTML = data.html;
+            instaObjects.classList.add("instaPost");
 
-    window.instgrm.Embeds.process();
-}
+            instaObjects.innerText = instaResults[i].Navn;
 
-getInstagramPost();
+            const instaImg = document.createElement("img");
+            instaImg.src = instaResults[i].InstagramImageURL;
+
+            instaObjects.appendChild(instaImg);
+            instaObjects.style.cursor = "pointer";
+
+
+
+            postList.appendChild(instaObjects);
+
+
+            instaImg.addEventListener("click", () => {
+                console.log("Image clicked!");
+                console.log(instaResults[i]);
+
+                const modal = document.querySelector("#instaModal")
+
+                    const modalImg = document.querySelector("#modalImage");
+                modalImg.src = instaResults[i].InstagramImageURL
+
+                const modalName = document.querySelector("#modalName");
+                const modalBmo = document.querySelector("#modalBmoScore");
+                const modalKit = document.querySelector("#modalKitScore");
+                const modalCap = document.querySelector("#modalCaption");
+                const modalLink = document.querySelector("#modalInstagramLink");
+
+                modalName.textContent = instaResults[i].Navn
+                modalBmo.textContent = "BMO Score: " + instaResults[i].BMO_Score
+                modalKit.textContent = "KIT Score: " + instaResults[i].KIT_Score
+
+                modalCap.textContent = instaResults[i].InstagramCaption
+                modalLink.href = instaResults[i].Link
+
+                modal.style.display = "flex";
+            })
+        }
+    });
+
+const modal = document.querySelector("#instaModal");
+const closeModal = document.querySelector("#closeModal");
+
+closeModal.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+modal.addEventListener("click", (event) => {
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+});

@@ -4,12 +4,16 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: "&copy; OpenStreetMap contributors"}).addTo(map)
 
 //Find brugerens lokation
+let brugerLatitude
+let brugerLongitude
 navigator.geolocation.getCurrentPosition((pos)=>{
+        brugerLatitude = pos.coords.latitude;
+        brugerLongitude = pos.coords.longitude
     const pin = L.icon({
         iconUrl: "ikoner/pin.png",
         iconSize: [60, 60]
     })
-    L.marker([pos.coords.latitude, pos.coords.longitude], { icon: pin }).addTo(markerLayer)
+    L.marker([brugerLatitude, brugerLongitude], { icon: pin }).addTo(map)
         .bindPopup(`<h3>DIN LOKATION</h3>`)
 
 })
@@ -113,7 +117,7 @@ const minBmoScore = document.querySelector("#min-bmo-score")
 const minKitScore = document.querySelector("#min-kit-score")
 
 const filterMarkørerne = () => {
-    fetch('http://localhost:3000/bmo/filters?navn=' + navn.value + '&bmo_pris=' + maxBmoPris.value + '&kit_pris=' + maxKitPris.value + '&bmo_score=' + minBmoScore.value + '&kit_score=' + minKitScore.value)
+    fetch('http://localhost:3000/bmo/filters?navn=' + navn.value + '&bmo_pris=' + maxBmoPris.value + '&kit_pris=' + maxKitPris.value + '&bmo_score=' + minBmoScore.value + '&kit_score=' + minKitScore.value + '&latitude=' + brugerLatitude + '&longitude=' + brugerLongitude + '&distance=' + distance.value)
         .then(response => response.json())
         .then(filter => {
             markører(filter)
