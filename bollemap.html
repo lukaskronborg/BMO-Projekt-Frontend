@@ -2,11 +2,92 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>bollemap</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <link rel="stylesheet" href="bollemap.css">
 </head>
 <body>
+<header>
 
+</header>
+
+
+<button id="filter-knap"><i data-lucide="sliders-horizontal"></i>
+    FILTERS
+    <i data-lucide="chevron-down" id="filter-pil"></i>
+</button>
+<div id="kort-filter">
+    <input type="text" id="navn" placeholder="Søg efter dit BMO sted">
+    <select id="distance">
+        <option value="" disabled selected>BMO'er indenfor din radius</option>
+        <option value="0.5">Indenfor 500 meter</option>
+        <option value="1">Indenfor 1 km</option>
+        <option value="2">Indenfor 2 km</option>
+        <option value="5">Indenfor 5 km</option>
+        <option value="10">Indenfor 10 km</option>
+        <option value="alt">< 10 km</option>
+    </select>
+    <select id="max-bmo-pris">
+        <option value="" disabled selected>Sorter BMO'en efter, hvad du er villig til at betale</option>
+        <option value="100">BMO-Pris under 100</option>
+        <option value="80">BMO-Pris under 80</option>
+        <option value="60">BMO-Pris under 60</option>
+        <option value="40">BMO-Pris under 40</option>
+        <option value="20">BMO-Pris under 20</option>
+    </select>
+    <select id="max-kit-pris">
+        <option value="" disabled selected>Sorter Kit-prisen efter, hvad du er villig til at betale</option>
+        <option value="200">KIT-Pris under 200</option>
+        <option value="150">KIT-Pris under 150</option>
+        <option value="100">KIT-Pris under 100</option>
+        <option value="75">KIT-Pris under 75</option>
+        <option value="50">KIT-Pris under 50</option>
+    </select>
+    <select id="min-bmo-score">
+        <option value="" disabled selected>Sorter efter BMO-Score</option>
+        <option value="1">BMO-Score over 1</option>
+        <option value="2">BMO-Score over 2</option>
+        <option value="3">BMO-Score over 3</option>
+        <option value="4">BMO-Score over 4</option>
+        <option value="5">BMO-Score over 5</option>
+    </select>
+    <select id="min-kit-score">
+        <option value="" disabled selected>Sorter efter KIT-Score</option>
+        <option value="1">KIT-Score over 1</option>
+        <option value="2">KIT-Score over 2</option>
+        <option value="3">KIT-Score over 3</option>
+        <option value="4">KIT-Score over 4</option>
+        <option value="5">KIT-Score over 5</option>
+    </select>
+</div>
+
+
+<div class="billeder-til-forklaring">
+    <div class="stol">
+        <img src="ikoner/stol.png">
+        <span class="stol-tekst">Siddepladser på stedet</span>
+    </div>
+    <div class="bolle">
+        <img src="ikoner/bolle.png">
+        <span class="bolle-tekst">To Go BMO</span>
+    </div>
+    <div class="første-plads">
+        <img src="ikoner/guld.png">
+        <span class="første-plads-tekst">Første pladsen</span>
+    </div>
+    <div class="lukket">
+        <img src="ikoner/lukket.png">
+        <span class="lukket-tekst">Anbefalede steder, der sidenhen er permanent lukket</span>
+    </div>
+</div>
+<div id="map">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+    lucide.createIcons();
+</script>
 <script src="bollemap.js"></script>
 </body>
 </html>
