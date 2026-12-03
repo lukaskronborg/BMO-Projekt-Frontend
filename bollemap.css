@@ -1,0 +1,87 @@
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    background-color: #F9F3E8;
+    color: #ff632d;
+}
+
+#map {
+    height: 600px;
+    width: 100%;
+    padding: 20px;
+}
+.billeder-til-forklaring {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.billeder-til-forklaring img {
+    height: 50px;
+    width: 50px;
+}
+.stol,
+.bolle,
+.første-plads,
+.lukket {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.lukket img {
+    width: 80px;
+    height: 80px;
+    padding: 0;
+}
+
+/*filterknappen*/
+#kort-filter {
+    display: none;
+}
+#filter-knap {
+    display: flex;
+    align-items: center;
+    background-color: #F9A549;
+    padding: 10px 16px;
+    color: #F9F3E8;
+    font-size: 14px;
+    border-radius: 15px;
+    gap: 10px;
+    cursor: pointer;
+    position: sticky;
+    top: 10px;
+    z-index: 1000;
+    border: 2px solid #ff632d;
+}
+#filter-knap svg {
+    width: 20px;
+    height: 20px;
+}
+#kort-filter {
+    display: none;
+    flex-wrap: wrap;
+    background-color: #F9A549;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    gap: 15px;
+    border: 2px solid #ff632d;;
+}
+#kort-filter input,
+#kort-filter select {
+    flex: 1;
+    min-width: 150px;
+    padding: 10px;
+    border: 1px solid #ff632d;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #F9F3E8;
+    color: #ff632d;
+}
+input::placeholder {
+    color: #ff632d;
+    background-color: #F9F3E8;
+}
