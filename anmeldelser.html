@@ -2,30 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>BMO ANMELDELSER</title>
     <link rel="stylesheet" href="anmeldelser.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-
+<h1>ANMELDELSER</h1>
+<header>
+    <nav >
+        <a href="forside.html">HJEM</a>
+        <a href="anmeldelser.html">BOLLEMAP</a>
+        <a href="bollebasen.html">BOLLEBASEN</a>
+        <a href="community.html">COMMUNITY</a>
+    </nav>
+</header>
+<div id="intro">
+    <h2>Søg efter din yndlings BMO, og læs vores anmeldelse</h2>
+    <p>Vi har besøgt 120+ steder med BMO og anmelder nye steder hver uge.</p>
+    <p>Følg med på vores<a id="instagram-link-intro" href="https://www.instagram.com/bolle.med.ost/?hl=da"> Instagram </a>for mange flere boller med ost! </p>
+</div>
+<input type="text" id="søg-input" placeholder="Find dit yndlings BMO sted">
+<p id="resultat-af-søgning"></p>
 <ul id="instaPostsListe">
-
 </ul>
 
 <div id="instaModal" class="modal">
     <div class="modalContent">
         <button id="closeModal">X</button>
-
         <img id="modalImage" src="" alt="Instagram Post">
-
         <h2 id="modalName"></h2>
-
         <p id="modalBmoScore"></p>
         <p id="modalKitScore"></p>
-
         <p id="modalCaption"></p>
-
         <a id="modalInstagramLink" href="" target="_blank">
-            Se den originale Instagram Post!
+            Se det originale Instagram Post!
         </a>
     </div>
 </div>

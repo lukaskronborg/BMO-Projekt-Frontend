@@ -1,43 +1,125 @@
-body {
-background-color: #f9f3e8;
+h1 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
 }
 
+/* Generelt design */
+body {
+    background-color: #F9F3E8;
+    color: #685B4E;
+}
 
+/*Nav*/
+nav {
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    letter-spacing: 2px;
+}
+nav a {
+    text-decoration: none;
+    color: #685B4E;
+}
+nav a:hover {
+    transform: scale(1.2);
+    color: #ff632d;
+}
+/*Intro*/
+#intro {
+    background-color: #685B4E;
+    color: #F9F3E8;
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+#intro h2 {
+    color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 25px;
+    margin: 0 0 10px 0;
+}
+#intro p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 10px auto;
+    font-family: 'DM sans', sans-serif;
+}
+#instagram-link-intro {
+    text-decoration: none;
+    color: #ff632d;
+}
+/* input */
+#søg-input {
+    display: block;
+    width: 40%;
+    margin: 20px auto;
+    text-align: center;
+    color: #ff632d;
+    background-color: #F9F3E8;
+    border-radius: 8px;
+    border: 2px solid #685B4E;
+    height: 40px;
+    font-size: 15px;
+    box-sizing: border-box;
+    padding: 10px 15px;
+}
+#søg-input::placeholder {
+    color: #ff632d;
+    font-family: 'DM Sans', sans-serif;
+}
+#søg-input:focus {
+    outline: 2px solid #ff632d;
+}
+#resultat-af-søgning {
+    margin: 10px auto;
+}
+/* Placering af anmeldelserne */
 #instaPostsListe {
     display: grid;
-    justify-content: center;
-    font-size: 20px;
-    grid-template-columns: 500px 500px;
-    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    width: 80%;
+    max-width: 1200px;
+    gap: 30px;
+    margin: 40px auto;
     padding: 0;
     list-style: none;
 }
 
+/* Design af de enkelte anmeldelseskort */
+.instaPost {
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    text-align: center;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+}
+
+/* Billeder på anmeldelseskortene */
 .instaPost img {
     width: 100%;
-    height: 350px;
-    object-fit: contain;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+.instaPost img:hover,
+.instaPost:hover {
+    transform: scale(1.05);
 }
 
-.instaPost {
-    border-radius: 30px;
-    border: 3px solid #ff632d;
-    background-color: #f9a549;
-    font-size: 25px;
-    font-family: 'DM Sans', sans-serif;
-    text-align: center;
-}
-/*
-border: 3px solid #fede00;
-    background-color: #cc0000;
-    list-style: none;
-    border-radius: 15px;
-    padding: 5px 40px;
-    margin: 10px;
-    font-size: 24px;
-    text-align: center;
-
- */
 .modal {
     display: none;
     position: fixed;
@@ -50,18 +132,19 @@ border: 3px solid #fede00;
     justify-content: center;
     align-items: center;
 }
-
+/* Modal pop ud vindue*/
 .modalContent {
     background-color: #f9f3e8;
     font-family: 'DM Sans', sans-serif;
     padding: 25px;
     border-radius: 30px;
     border: 3px solid #ff632d;
-    width: 80%;
-    max-width: 600px;
     max-height: 85vh;
     overflow-y: auto;
     position: relative;
+    width: 85%;
+    max-width: 1000px;
+    box-sizing: border-box;
 }
 
 #modalImage {
@@ -70,9 +153,48 @@ border: 3px solid #fede00;
     object-fit: contain;
 }
 
+#modalName {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 40px;
+    color: #ff632d;
+}
+#modalBmoScore,
+#modalKitScore {
+    background-color: #685B4E;
+    color: #F9F3E8;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive
+}
+#modalCaption {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #685B4E;
+    font-family: 'DM Sans', sans-serif
+}
+#modalInstagramLink {
+    color: #ff632d;
+    font-weight: bold;
+    text-decoration: none;
+}
+#modalInstagramLink:hover {
+    text-decoration: underline;
+}
+/*luk-knappen */
 #closeModal {
+    color: #ff632d;
+    border: 1px solid #ff632d;
+    border-radius: 8px;
+    background-color: #F9F3E8;
+    transition: transform 0.3s ease;
     position: absolute;
     top: 10px;
     right: 10px;
     cursor: pointer;
 }
+#closeModal:hover {
+    transform: scale(1.2);
+}
+/* Mobilvisning */
