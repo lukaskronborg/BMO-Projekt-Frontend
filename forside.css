@@ -1,0 +1,121 @@
+html {
+    background-color: #f9f3e8;
+    scroll-behavior: smooth;
+}
+
+/*navigation*/
+.navigation-bar {
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 15px;
+    padding: 30px 5px;
+    margin: 20px 50px;
+}
+
+.navigation-bar a {
+    color: #ff632d
+}
+
+.navigation-bar a:hover {
+    color: #e2833a;
+}
+
+.nav-container {
+    box-sizing: border-box;
+}
+
+/*logo*/
+.bmoLogo {
+    width: 150px;
+    height: 150px;
+}
+
+
+/*header*/
+h1 {
+    color: #ff632d;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+.slogan {
+    color: #ff632d;
+    display: flex;
+    justify-content: center;
+}
+
+/*quotes*/
+.quotes {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.quote1 {
+    color: #01402E;
+    width: 450px;
+    height: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.quote1 p {
+    padding-top: 20px;
+}
+
+.quote2 {
+    color: #01402E;
+    width: 450px;
+    height: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.quote2 p {
+    padding-top: 20px;
+}
+
+.quote3 {
+    color: #01402E;
+    width: 450px;
+    height: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.quote3 p {
+    padding-top: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 15px;
+    padding: 30px 5px;
+    margin: 20px 50px;
+}
+
+footer a {
+    color: #ff632d
+}
+
+footer a:hover {
+    color: #e2833a;
+}
+
+.email-ikon {
+
+}
+
+.email-tekst {
+    padding-left: 5px;
+}
+
+
+
+
+
