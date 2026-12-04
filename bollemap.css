@@ -126,10 +126,10 @@ nav a:hover {
     width: 200px;
     box-sizing: border-box;
     height: 40px;
+    transition: transform 0.3s ease;
 }
 
 #nulstil-knap:hover {
-    transition: transform 0.3s ease;
     transform: scale(1.2);
 }
 /*ikon billederne*/
@@ -180,6 +180,18 @@ nav a:hover {
 }
 /*mobilvisning*/
 @media (max-width: 600px) {
+    #intro {
+        width: 100%;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 40px;
+    }
+    nav {
+        flex-wrap: wrap;
+        font-size: 13px;
+        gap: 10px;
+    }
     nav a {
         padding: 10px;
     }
@@ -207,5 +219,14 @@ nav a:hover {
     #filter-knap {
         width: 100%;
         justify-content: center;
+    }
+    #nulstil-knap {
+        max-width: 100%;
+    }
+    .billeder-til-forklaring {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        gap: 10px;
+        font-size: 10px;
     }
 }
