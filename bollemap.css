@@ -1,0 +1,188 @@
+h1 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    background-color: #F9F3E8;
+    color: #ff632d;
+}
+#intro {
+    background-color: #685B4E;
+    color: #F9F3E8;
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+#intro h2 {
+    color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 25px;
+    margin: 0 0 10px 0;
+}
+#intro p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 10px auto;
+    font-family: 'DM sans', sans-serif;
+}
+nav {
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    letter-spacing: 2px;
+}
+nav a {
+    text-decoration: none;
+    color: #685B4E;
+}
+nav a:hover {
+    transform: scale(1.2);
+    color: #ff632d;
+}
+
+#map {
+    height: 70vh;
+    width: 80%;
+    border-radius: 20px;
+    margin: 0 auto 20px auto;
+
+}
+.billeder-til-forklaring {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    width: 80%;
+    margin: -20px auto -10px auto;
+    padding: 5px 0;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.stol,
+.bolle,
+.første-plads,
+.lukket {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #685B4E;
+}
+
+.billeder-til-forklaring img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.billeder-til-forklaring p {
+    margin: 0;
+}
+.lukket img {
+    width: 80px;
+    height: 80px;
+}
+
+/*filterknappen*/
+#filter-knap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F9F3E8;
+    padding: 10px 16px;
+    color: #685B4E;
+    font-size: 30px;
+    gap: 10px;
+    cursor: pointer;
+    top: 10px;
+    z-index: 1000;
+    border: none;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    margin: 20px auto;
+    transition: transform 0.3s ease;
+}
+#filter-knap:hover {
+    color: #ff632d;
+}
+#filter-knap svg {
+    width: 30px;
+    height: 30px;
+}
+#kort-filter {
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    background-color: #F9F3E8;
+    max-width: 1000px;
+    margin: 20px auto;
+    border: none
+}
+
+#kort-filter input,
+#kort-filter select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 2px solid #685B4E;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #F9F3E8;
+    color: #ff632d;
+    height: 45px;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif
+}
+
+#kort-filter input::placeholder {
+    color: #ff632d;
+    font-family: 'DM Sans', sans-serif
+}
+#kort-filter input:hover,
+#kort-filter select:hover {
+    border:2px solid #ff632d;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        padding: 10px;
+    }
+    body {
+        padding: 10px;
+    }
+
+    #map {
+        width: 100%;
+        height: 60vh;
+    }
+
+    #kort-filter {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+        gap: 10px;
+    }
+
+    #kort-filter input,
+    #kort-filter select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #filter-knap {
+        width: 100%;
+        justify-content: center;
+    }
+}
