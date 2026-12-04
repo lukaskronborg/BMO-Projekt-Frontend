@@ -1,7 +1,6 @@
 fetch("http://localhost:3000/instaPosts")
     .then(response => response.json())
     .then(instaResults => {
-
         const postList = document.querySelector("#instaPostsListe");
 
         for (let i = 0; i < instaResults.length; i++) {
