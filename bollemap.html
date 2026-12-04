@@ -5,21 +5,32 @@
     <title>bollemap</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <link rel="stylesheet" href="bollemap.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
+<h1>BOLLEMAP</h1>
 <header>
-
+    <nav >
+        <a href="forside.html">HJEM</a>
+        <a href="anmeldelser.html">ANMELDELSER</a>
+        <a href="bollebasen.html">BOLLEBASEN</a>
+        <a href="community.html">COMMUNITY</a>
+    </nav>
 </header>
+<div id="intro">
+    <h2>Find din næste BMO</h2>
 
-
+    <p>Vi har spist os gennem BMO’er i København og lagt vejen forbi enkelte udvalgte steder i Jylland, på Fyn, og sågar i udlandet.</p>
+    <p>Gå på opdagelse i dit nabolag og filtrér efter afstand, pris og score.</p>
+</div>
 <button id="filter-knap"><i data-lucide="sliders-horizontal"></i>
-    FILTERS
+    FILTRE
     <i data-lucide="chevron-down" id="filter-pil"></i>
 </button>
 <div id="kort-filter">
-    <input type="text" id="navn" placeholder="Søg efter dit BMO sted">
+    <input type="text" id="navn" placeholder="Find et BMO sted">
     <select id="distance">
-        <option value="" disabled selected>BMO'er indenfor din radius</option>
+        <option value="" disabled selected>Vælg afstand</option>
         <option value="0.5">Indenfor 500 meter</option>
         <option value="1">Indenfor 1 km</option>
         <option value="2">Indenfor 2 km</option>
@@ -28,7 +39,7 @@
         <option value="">Alle</option>
     </select>
     <select id="max-bmo-pris">
-        <option value="" disabled selected>Sorter BMO'en efter, hvad du er villig til at betale</option>
+        <option value="" disabled selected>Maks. BMO-pris</option>
         <option value="100">BMO-Pris under 100</option>
         <option value="80">BMO-Pris under 80</option>
         <option value="60">BMO-Pris under 60</option>
@@ -36,7 +47,7 @@
         <option value="20">BMO-Pris under 20</option>
     </select>
     <select id="max-kit-pris">
-        <option value="" disabled selected>Sorter Kit-prisen efter, hvad du er villig til at betale</option>
+        <option value="" disabled selected>Maks. KIT-pris</option>
         <option value="200">KIT-Pris under 200</option>
         <option value="150">KIT-Pris under 150</option>
         <option value="100">KIT-Pris under 100</option>
@@ -44,7 +55,7 @@
         <option value="50">KIT-Pris under 50</option>
     </select>
     <select id="min-bmo-score">
-        <option value="" disabled selected>Sorter efter BMO-Score</option>
+        <option value="" disabled selected>Min. BMO-Score</option>
         <option value="1">BMO-Score over 1</option>
         <option value="2">BMO-Score over 2</option>
         <option value="3">BMO-Score over 3</option>
@@ -52,7 +63,7 @@
         <option value="5">BMO-Score over 5</option>
     </select>
     <select id="min-kit-score">
-        <option value="" disabled selected>Sorter efter KIT-Score</option>
+        <option value="" disabled selected>Min. KIT-Score</option>
         <option value="1">KIT-Score over 1</option>
         <option value="2">KIT-Score over 2</option>
         <option value="3">KIT-Score over 3</option>
@@ -65,19 +76,19 @@
 <div class="billeder-til-forklaring">
     <div class="stol">
         <img src="ikoner/stol.png">
-        <span class="stol-tekst">Siddepladser på stedet</span>
+        <span class="stol-tekst">SIDDEPLADSER PÅ STEDET</span>
     </div>
     <div class="bolle">
         <img src="ikoner/bolle.png">
-        <span class="bolle-tekst">To Go BMO</span>
+        <span class="bolle-tekst">TO GO BMO</span>
     </div>
     <div class="første-plads">
         <img src="ikoner/guld.png">
-        <span class="første-plads-tekst">Første pladsen</span>
+        <span class="første-plads-tekst">FØRSTEPLADSEN</span>
     </div>
     <div class="lukket">
         <img src="ikoner/lukket.png">
-        <span class="lukket-tekst">Anbefalede steder, der sidenhen er permanent lukket</span>
+        <span class="lukket-tekst">LUKKET PERMANENT</span>
     </div>
 </div>
 <div id="map">
