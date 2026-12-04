@@ -10,17 +10,18 @@ L.tileLayer('https://tiles.stadiamaps.com/tiles/alidade_smooth/{z}/{x}/{y}{r}.{e
 //Find brugerens lokation
 let brugerLatitude
 let brugerLongitude
-navigator.geolocation.getCurrentPosition((pos)=>{
-        brugerLatitude = pos.coords.latitude;
-        brugerLongitude = pos.coords.longitude
+navigator.geolocation.getCurrentPosition((pos)=> {
+    brugerLatitude = pos.coords.latitude;
+    brugerLongitude = pos.coords.longitude
+    console.log("Lokation fundet:", brugerLatitude, brugerLongitude)
     const pin = L.icon({
         iconUrl: "ikoner/pin.png",
         iconSize: [60, 60]
     })
-    L.marker([brugerLatitude, brugerLongitude], { icon: pin }).addTo(map)
+    L.marker([brugerLatitude, brugerLongitude], {icon: pin, zIndexOffset: 1000}).addTo(map)
         .bindPopup(`<h3>DIN LOKATION</h3>`)
-
 })
+
 // Tilføjelse af alle placeringer til kortet
 const getAllBMOPlaces = () => {
     return fetch("http://localhost:3000/bmo/alle-anmeldelser")
@@ -67,8 +68,6 @@ const markører = (data) => {
         .then(response => response.json())
         .then(top3 => {
             markerLayer.clearLayers()
-
-
             data.forEach((cafe) => {
                 let cafeIkon = bolleIkon
                 const topCafe = top3.find(
@@ -100,7 +99,6 @@ getAllBMOPlaces().then(data => {
 //filter knappen
 const filterKnap = document.querySelector("#filter-knap")
 const filterPil = document.querySelector("#filter-pil")
-console.log(filterPil)
 const kortFilter = document.querySelector("#kort-filter")
 filterKnap.addEventListener("click", () => {
     if (kortFilter.style.display === "grid") {
@@ -121,6 +119,7 @@ const maxBmoPris = document.querySelector("#max-bmo-pris")
 const maxKitPris = document.querySelector("#max-kit-pris")
 const minBmoScore = document.querySelector("#min-bmo-score")
 const minKitScore = document.querySelector("#min-kit-score")
+const nulstilKnap = document.querySelector("#nulstil-knap")
 
 const filterMarkørerne = () => {
     fetch('http://localhost:3000/bmo/filters?navn=' + navn.value + '&bmo_pris=' + maxBmoPris.value + '&kit_pris=' + maxKitPris.value + '&bmo_score=' + minBmoScore.value + '&kit_score=' + minKitScore.value + '&latitude=' + brugerLatitude + '&longitude=' + brugerLongitude + '&distance=' + distance.value)
@@ -135,4 +134,16 @@ maxKitPris.addEventListener("change", filterMarkørerne)
 distance.addEventListener("change", filterMarkørerne)
 minKitScore.addEventListener("change", filterMarkørerne)
 minBmoScore.addEventListener("change", filterMarkørerne)
+nulstilKnap.addEventListener("click", () => {
+    navn.value = ""
+    maxBmoPris.value = ""
+    maxKitPris.value = ""
+    distance.value = ""
+    minKitScore.value = ""
+    minBmoScore.value = ""
+    getAllBMOPlaces().then(data => {
+        markører(data)
+    })
+})
+
 
