@@ -184,4 +184,38 @@ footer a:hover {
 
 
 
+/*
+Spin the wheel CSS
+ */
 
+
+.wheelContainer {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.wheelPointer {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    width: 0;
+    height: 0;
+
+    border-left: 14px solid transparent;
+    border-right: 14px solid transparent;
+    border-top: 24px solid #ff632d;
+}
+
+#spinBtn {
+    display: none;
+}
+
+#morgenRutineBox {
+    display: none;
+}
