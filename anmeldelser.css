@@ -1,8 +1,17 @@
 h1 {
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
-    font-size: 60px;
+    font-size: 70px;
     display: flex;
     justify-content: center;
+    margin: 20px;
+    letter-spacing: 4px;
+    color: #ff632d;
+}
+.bmoLogo {
+    width: 150px;
+    height: 150px;
+    margin-left: 30px;
+    position: absolute;
 }
 
 /* Generelt design */
@@ -16,7 +25,7 @@ nav {
     font-family: 'DM Sans', sans-serif;
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 50px;
     font-size: 20px;
     transition: transform 0.3s ease;
     letter-spacing: 2px;
@@ -81,6 +90,8 @@ nav a:hover {
 }
 #resultat-af-søgning {
     margin: 10px auto;
+    color: #ff632d;
+    font-family: 'DM Sans', sans-serif;
 }
 /* Placering af anmeldelserne */
 #instaPostsListe {
@@ -196,5 +207,37 @@ nav a:hover {
 }
 #closeModal:hover {
     transform: scale(1.2);
+}
+
+/*footer*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 20px 0;
+    border-top: 1.5px solid #685B4E;
+    color: #685B4E;
+}
+
+footer h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #ff632d;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+.ikoner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.ikoner a {
+    transition: 0.3s ease;
+    color: #ff632d;
+}
+
+.ikoner svg:hover {
+    color: #ff632d;
+    transform: scale(1.15);
 }
 /* Mobilvisning */
