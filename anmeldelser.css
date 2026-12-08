@@ -33,9 +33,13 @@ nav {
 nav a {
     text-decoration: none;
     color: #685B4E;
+    margin-bottom: 15px;
 }
 nav a:hover {
     transform: scale(1.2);
+    color: #ff632d;
+}
+nav a.aktiv-side {
     color: #ff632d;
 }
 /*Intro*/
@@ -71,7 +75,7 @@ nav a:hover {
     display: block;
     width: 40%;
     margin: 20px auto;
-    text-align: center;
+    text-align: left;
     color: #ff632d;
     background-color: #F9F3E8;
     border-radius: 8px;
@@ -80,6 +84,7 @@ nav a:hover {
     font-size: 15px;
     box-sizing: border-box;
     padding: 10px 15px;
+    letter-spacing: 2px;
 }
 #søg-input::placeholder {
     color: #ff632d;

@@ -28,13 +28,18 @@ nav {
     font-size: 20px;
     transition: transform 0.3s ease;
     letter-spacing: 2px;
+
 }
 nav a {
     text-decoration: none;
     color: #685B4E;
+    margin-bottom: 15px;
 }
 nav a:hover {
     transform: scale(1.2);
+    color: #ff632d;
+}
+nav a.aktiv-side {
     color: #ff632d;
 }
 /*intro*/
