@@ -1,11 +1,7 @@
  // Query selects til hjulet //
     const spinBtn = document.querySelector("#spinBtn");
-    const findBagerierBtn = document.querySelector("#findBagerierBtn");
-
     const wheelCanvas = document.querySelector("#spinWheel");
-
     const cityInput = document.querySelector("#byInput");
-
     const spinText = document.querySelector("#resultatText");
 
     // Query selects til morgen rutine //
@@ -21,8 +17,7 @@
     let bageriIds = []
 
     // spinTheWheel funktion //
-    findBagerierBtn.addEventListener("click", () => {
-
+    const hentBagerier = () => {
         const by = cityInput.value
         if (by === "") {
             console.log("Vælg venligst en by");
@@ -64,7 +59,8 @@
 
                 const wheelColors = [
                     "#e2833a",
-                    "#685b4e"
+                    "#685b4e",
+                    "#ff632d"
                 ]
 
                 // Sørger for man kan lave nyt spin //
@@ -104,18 +100,20 @@
                                 formatter: (value, context) => {
                                     return context.chart.data.labels[context.dataIndex];
                                 },
+                                font: (context) => {
+                                    const name = context.chart.data.labels[context.dataIndex];
 
-                            font: {
-                                size: name.length > 15 ? 9 :
-                                    name.length > 10 ? 10 : 12,
-                                weight: "bold"
-                            },
+                                    return {
+                                        size: name.length > 15 ? 9 :
+                                            name.length > 10 ? 10 : 12,
+                                        weight: "bold"
+                                    };
+                                },
                             textAlign: "center",
 
                             align: "center",
                             anchor: "center",
                             offset: 0,
-
                                 rotation: (context) => {
                                     const arc = context.chart
                                         .getDatasetMeta(0)
@@ -125,13 +123,15 @@
 
                                     let degrees = angle * (180 / Math.PI);
 
-                                    // Keep text readable
+                                    degrees = ((degrees % 360) + 360) % 360;
+
                                     if (degrees > 90 && degrees < 270) {
-                                        degrees += 180;
+                                        degrees -= 180;
                                     }
 
                                     return degrees;
                                 }
+
                             }
                         }
                     },
@@ -142,19 +142,20 @@
                 document.querySelector(".wheelPointer").style.display = "block";
                 spinBtn.style.display = "block";
     })
-})
-
+}
+ hentBagerier()
+ cityInput.addEventListener("change", () => {
+     hentBagerier()
+ })
  spinBtn.addEventListener("click", () => {
 
      if (!spinChart) {
          console.log("Find bagerier first!");
          return;
      }
-
      spinBtn.disabled = true;
-
      spinText.textContent = "";
-
+     morgenRutine.style.display = "none";
      spinChart.options.animation = {
          duration: 3000,
          easing: "easeOutQuart",
@@ -184,27 +185,23 @@
                      }
                  }
              });
-
-             if (selectedIndex !== -1) {
-                 spinText.textContent = `Du skal besøge ${spinChart.data.labels[selectedIndex]}!`;
-             }
              if (selectedIndex !== -1) {
                  const winnerId = bageriIds[selectedIndex]
-                 spinText.textContent = `Din morgen rutine: ${spinChart.data.labels[selectedIndex]}`;
+                 spinText.innerHTML = `Din morgenrutine starter hos <strong>${spinChart.data.labels[selectedIndex]}</strong>`
 
                  fetch(`http://localhost:3000/morgenRutine?bageri_id=${winnerId}`)
                      .then(response => response.json())
                      .then(morgenRutineResult => {
                          console.log(winnerId);
 
-                        sangText.textContent = `Sang: ${morgenRutineResult[0].sang}`;
-                        drikText.textContent = `Drikkevare: ${morgenRutineResult[0].drik}`
-                        gåturText.textContent = `Gåtur: ${morgenRutineResult[0].gåtur}`
+                         sangText.innerHTML = `Snup en <span class="resultatHighlight">${morgenRutineResult[0].drik}</span>, sæt <span class="resultatHighlight">${morgenRutineResult[0].sang}</span> i ørerne, og nyd en hyggelig gåtur omkring <span class="resultatHighlight">${morgenRutineResult[0].gåtur}</span>.`;
 
                          morgenRutine.style.display = "block";
                      })
              }
              spinBtn.disabled = false;
+             spinChart.options.animation = false;
+             spinChart.update("none");
          }
      };
 
@@ -213,5 +210,6 @@
      spinChart.options.rotation += (Math.PI * 2 * randomRotations) + (Math.random() * Math.PI * 2);
 
      spinChart.update();
- });
+ })
+
 
