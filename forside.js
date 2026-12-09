@@ -1,4 +1,11 @@
- // Query selects til hjulet //
+document.addEventListener("DOMContentLoaded", () => {
+
+    requestAnimationFrame(() => {
+        document.body.className = "visible";
+    });
+
+});
+// Query selects til hjulet //
     const spinBtn = document.querySelector("#spinBtn");
     const wheelCanvas = document.querySelector("#spinWheel");
     const cityInput = document.querySelector("#byInput");

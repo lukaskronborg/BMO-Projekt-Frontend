@@ -1,3 +1,14 @@
+body {
+    transition: opacity 1s ease-out;
+}
+.hidden {
+    opacity: 0;
+}
+
+.visible {
+    opacity: 1;
+}
+
 html {
     background-color: #f9f3e8;
     scroll-behavior: smooth;
@@ -16,6 +27,10 @@ header {
     top: 0;
     background-color: #685b4e;
      */
+}
+
+* {
+    box-sizing: border-box;
 }
 
 .bmoLogo {
