@@ -30,7 +30,7 @@ BMOscoreBtn.addEventListener("click", function() {
         .then(response => response.json())
         .then(data => {
             const resultat = document.querySelector("#resultat");
-            resultat.innerText = "Din BMO-score er: " + data.bmo_score;
+            resultat.innerHTML = "Din BMO-score er: " + data.bmo_score;
             hentBMOHistorik();
         });
 });

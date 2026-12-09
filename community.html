@@ -7,7 +7,9 @@
     <link rel="icon" href="favigon.png" type="image/png">
 </head>
 <body>
-<img src="logo_2.png" alt="Logo" class="bmoLogo">
+<a href="forside.html">
+    <img src="logo_2.png" alt="Logo" class="bmoLogo">
+</a>
 <h1 class="hoved-overskrift">COMMUNITY</h1>
 <header>
     <nav >
@@ -18,66 +20,111 @@
         <a href="community.html"class="aktiv-side">COMMUNITY</a>
     </nav>
 </header>
+<div id="intro">
+    <h2>Hvad gør en BMO til ren magi?</h2>
+    <p>Er det den sprøde krumme, det tandsmør-tykke lag eller en ost, der kan smages helt ned i tæerne?</p>
+    <p>Vi vil høre jeres helt personlige dom! Smid dine point ind herunder, og lad algoritmen afsløre,
+        om din BMO-smag er i verdensklasse – eller bare en tør bolle med drømme. </p>
+</div>
+<div class="alt-indhold">
+    <h1> Udregn din egen BMO score!</h1>
+    <p>Er bollen sprød, smørret tilpas saltet og osten helt perfekt?
+        Giv dine point, og find din samlede BMO-score.</p>
 
-<h1> Udregn din egen BMO score!</h1>
-<p>
-    <strong>Hvad gør en BMO til ren magi?</strong> 🥐🧀🧈
-    <br>
-    Er det den sprøde krumme, det tandsmør-tykke lag eller en ost, der kan smages helt ned i tæerne?
-    Vi vil høre jeres helt personlige dom! Smid dine point ind herunder, og lad algoritmen afsløre,
-    om din BMO-smag er i verdensklasse – eller bare en tør bolle med drømme.
-</p>
-<input id="StedBMO" type="text" placeholder="Bageri eller café" style="width: 180px;">
-<input id="Bolle" type="number" min="0" max="6" placeholder="Bolle" style="width: 140px;">
-<input id="Ost" type="number" min="0" max="6" placeholder="Ost" style="width: 140px;">
-<input id="Smør" type="number" min="0" max="6" placeholder="Smør" style="width: 140px;">
-<button id="beregnBMObtn">Beregn</button>
-<div id="resultat"></div>
-<h3>BMO-scores fra community</h3>
-<details>
-    <summary>Vis / skjul BMO-scores</summary>
-    <ul id="bmoHistorik"></ul>
-</details>
+    <div class="scoreFelter">
+        <label for="StedBMO">Bageri eller café</label>
+        <input id="StedBMO" type="text" placeholder="Indtast navn" style="width: 180px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="bolle">Bolle</label>
+        <input id="Bolle" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Ost">Ost</label>
+        <input id="Ost" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Smør">Smør</label>
+        <input id="Smør" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
 
+    <button id="beregnBMObtn">Beregn</button>
 
+    <div id="resultat"></div>
+    <h3>BMO-scores fra community</h3>
+    <details>
+        <summary>Vis / skjul BMO-scores</summary>
+        <ul id="bmoHistorik"></ul>
+    </details>
 
-
-<h1> Udregn din egen KIT score!</h1>
-<p>
-    <strong>Den hellige treenighed: BMO, kaffe og noget sødt!</strong> ☕🍰
-    <br>
-    En rigtig café-tur handler ikke kun om bollen – den kræver den perfekte trekløver. Smid dine point ind for BMO, kaffe og sødt herunder, og lad os udregne din samlede Kit-score for at se, om dit café-kit er ren luksus eller trænger til en opgradering!
-</p>
-<input id="StedBMO2" type="text" placeholder="Bageri eller café" style="width: 180px;">
-<input id="Bolle2" type="number" min="0" max="6" placeholder="Bolle" style="width: 140px;">
-<input id="Ost2" type="number" min="0" max="6" placeholder="Ost" style="width: 140px;">
-<input id="Smør2" type="number" min="0" max="6" placeholder="Smør" style="width: 140px;">
-<input id="Sødt" type="number" min="0" max="6" placeholder="Sødt" style="width: 140px;">
-<input id="Kaffe" type="number" min="0" max="6" placeholder="Kaffe" style="width: 140px;">
-<button id="beregnKITbtn">Beregn</button>
-<div id="resultat2"></div>
-<h3>KIT-scores fra community</h3>
-<details>
-    <summary>Vis / skjul KIT-scores</summary>
-    <ul id="KITHistorik"></ul>
-</details>
+<hr>
 
 
-<h1>Kom med en anbefaling</h1>
-<p>
-    <strong>Sidder du inde med en hemmelig BMO-perle?</strong>
-    <br>
-    Vi er altid på jagt efter den næste sprøde bolle, den syndigste ost eller en kop kaffe, der kan vække selv en træt mandag. Smid dit tip herunder, så vi kan komme ud og smage på sagerne!
-</p>
+    <h1> Udregn din egen KIT score!</h1>
+    <p>
+        <strong>Den hellige treenighed: BMO, kaffe og noget sødt!</strong>
+        <br>
+        En rigtig café-tur handler ikke kun om bollen – den kræver den perfekte trekløver. Smid dine point ind for BMO, kaffe og sødt herunder, og lad os udregne din samlede Kit-score for at se, om dit café-kit er ren luksus eller trænger til en opgradering!
+    </p>
+    <div class="scoreFelter">
+        <label for="StedBMO">Bageri eller café</label>
+        <input id="StedBMO2" type="text" placeholder="Indtast navn" style="width: 180px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="bolle">Bolle</label>
+        <input id="Bolle2" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Ost">Ost</label>
+        <input id="Ost2" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Smør">Smør</label>
+        <input id="Smør2" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Sødt">Det søde</label>
+        <input id="Sødt" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <div class="scoreFelter">
+        <label for="Kaffe">Kaffe</label>
+        <input id="Kaffe" type="number" min="0" max="6" placeholder="Point" style="width: 140px;">
+    </div>
+    <button id="beregnKITbtn">Beregn</button>
+    <div id="resultat2"></div>
+    <h3>KIT-scores fra community</h3>
+    <details>
+        <summary>Vis / skjul KIT-scores</summary>
+        <ul id="KITHistorik"></ul>
+    </details>
+    <hr>
+    <h1>Kom med en anbefaling</h1>
+        <p>
+            <strong>Sidder du inde med en hemmelig BMO-perle?</strong>
+            <br>
+            Vi er altid på jagt efter den næste sprøde bolle, den syndigste ost eller en kop kaffe, der kan vække selv en træt mandag. Smid dit tip herunder, så vi kan komme ud og smage på sagerne!
+        </p>
+    <div class="anbefalingsafsnit">
+        <div class="scoreFelter">
+            <label for="navn">Bageri eller café</label>
+            <input id="navn" type="text" placeholder="Indtast navn" style="width: 165px;">
+        </div>
+        <div class="scoreFelter">
+            <label for="by">By</label>
+            <input id="by" type="text" placeholder="Indtast by eller område" style="width: 180px;">
+        </div>
+        <div class="scoreFelter-kommentar-og-knap">
+            <div class="scoreFelter-kommentar">
+            <label for="kommentar">Kommentar</label>
+            <textarea id="kommentar" type="text"placeholder="Hvorfor skal vi prøve netop denne?" style="width: 342px; height: 80px; font-family: Arial, sans-serif; font-size: 13.3px; font-style: italic;"></textarea>
+            <button id="sendAnbefalingBtn">Send anbefaling</button>
+            </div>
+        </div>
+    </div>
 
-<input id="navn" type="text" placeholder="Navn på stedet" style="width: 165px;">
-<input id="by" type="text" placeholder="By" style="width: 165px;">
-<br><br>
-<textarea id="kommentar" placeholder="Hvorfor skal vi prøve netop denne?" style="width: 342px; height: 80px; font-family: Arial, sans-serif; font-size: 13.3px; font-style: italic;"></textarea>
-<br>
-<button id="sendAnbefalingBtn">Send anbefaling</button>
-<div id="anbefalingResultat"></div>
-<footer class="">
+    <div id="anbefalingResultat"></div>
+</div>
+<footer>
     <h2>BOLLE MED OST</h2>
     <div class="ikoner">
         <a class="e-mail" href="mailto:bollemedost@outlook.com">

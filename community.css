@@ -3,7 +3,7 @@
 }
 
 body {
-    margin: 0;
+
     padding: 0 20px 60px;
     background-color: #f9f3e8;
     color: #685b4e;
@@ -47,6 +47,40 @@ nav a:hover {
 nav a.aktiv-side {
     color: #ff632d;
 }
+/*Intro*/
+#intro {
+    background-color: #F0E4D2;
+    color: #685B4E;
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+#intro h2 {
+    color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 25px;
+    margin: 0 0 10px 0;
+}
+#intro p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 10px auto;
+    font-family: 'DM sans', sans-serif;
+}
+.alt-indhold {
+    width: 80%;
+    margin: 0 auto;
+
+}
+hr {
+    border: none;
+    border-top: 1.5px solid #e6dccb;
+    margin: 30px 0;
+}
 h1 {
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     color: #ff632d;
@@ -61,8 +95,8 @@ h1:first-of-type {
 
 h3 {
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
-    color: #01402e;
-    font-size: 26px;
+    color: #685B4E;
+    font-size: 20px;
     margin: 25px 0 10px 0;
 }
 
@@ -72,14 +106,14 @@ p {
 }
 
 p strong {
-    color: #01402e;
+    color: #685B4E;
 }
 
 input,
 textarea {
     font-family: 'DM Sans', sans-serif;
     font-size: 15px;
-    color: #01402e;
+    color: #685B4E;
     background-color: #fffdf9;
     border: 2px solid #e6dccb;
     border-radius: 10px;
@@ -90,7 +124,7 @@ textarea {
 input:focus,
 textarea:focus {
     outline: none;
-    border-color: #01402e;
+    border-color: #685B4E;
 }
 
 textarea {
@@ -99,9 +133,23 @@ textarea {
     max-width: 500px;
     min-height: 90px;
 }
+.scoreFelter {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 5px;
 
-button {
+}
+
+.scoreFelter label {
     font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #685B4E;
+    margin-left: 3px;
+    margin-bottom: -5px;
+}
+button {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     font-weight: bold;
     font-size: 15px;
     color: #f9f3e8;
@@ -109,12 +157,14 @@ button {
     border: none;
     border-radius: 20px;
     padding: 10px 22px;
-    margin: 6px 0 10px 0;
     cursor: pointer;
+    transition: transform 0.3s ease;
+    vertical-align: bottom;
+    margin-bottom: 11px;
 }
 
 button:hover {
-    background-color: #e2833a;
+    transform: scale(1.2);
 }
 
 #resultat,
@@ -123,7 +173,32 @@ button:hover {
     max-width: 750px;
     margin: 12px 0;
     font-weight: bold;
-    color: #01402e;
+    color: #685B4E;
+}
+.anbefalingsafsnit {
+    width: 500px;
+    max-width: 100%;
+}
+
+.anbefalingsafsnit button {
+    display: block;
+    margin-left: auto;
+}
+
+.scoreFelter-kommentar {
+    display: flex;
+    flex-direction: column;
+}
+
+.scoreFelter-kommentar-og-knap {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.scoreFelter-kommentar-og-knap button {
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 ul {
@@ -157,8 +232,9 @@ ul li ul li {
 }
 
 #KITHistorik li {
-    border-left-color: #01402e;
+    border-left-color: #685B4E;
 }
+
 /*Footer*/
 footer {
     display: flex;
@@ -189,4 +265,107 @@ footer h2 {
 .ikoner svg:hover {
     color: #ff632d;
     transform: scale(1.15);
+}
+@media (max-width: 600px) {
+
+    body {
+        margin: 0;
+        padding: 0 15px 30px;
+    }
+
+    .bmoLogo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .hoved-overskrift {
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    #intro,
+    .alt-indhold,
+    footer {
+        width: 100%;
+    }
+
+    #intro {
+        padding: 20px 15px;
+    }
+
+    #intro h2 {
+        font-size: 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .scoreFelter {
+        display: inline-flex;
+        width: calc(50% - 5px);
+        margin-bottom: 10px;
+        vertical-align: top;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        margin-right: 0;
+        font-size: 16px;
+    }
+
+    .anbefalingsafsnit {
+        width: 100%;
+    }
+
+    .scoreFelter-kommentar-og-knap {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    button {
+        display: block;
+        margin: 10px 0;
+    }
+
+    button:hover {
+        transform: none;
+    }
+
+    hr {
+        margin: 25px 0;
+    }
+
+    footer {
+        align-items: center;
+        gap: 15px;
+    }
+
+    footer h2 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .ikoner {
+        gap: 15px;
+    }
 }

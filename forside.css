@@ -3,6 +3,9 @@ html {
     scroll-behavior: smooth;
     font-family: 'DM Sans', sans-serif;
 }
+body {
+    margin: 0 10px 0 10px;
+}
 
 /*nav-bar*/
 h1 {
@@ -171,49 +174,66 @@ nav a.aktiv-side {
 .quotes {
     display: flex;
     justify-content: space-evenly;
-    background-color: #e2833a;
+    background-color: #685B4E;
     border-radius: 15px;
-    padding: 10px 20px;
+    padding: 5px 20px;
+}
 
+.quotes h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 30px;
+    color: #ff632d;
 }
 
 .quote1 {
-    color: #685b4e;
+    color: #F9F3E8;
     width: 450px;
     height: 200px;
     padding: 10px;
     text-align: center;
+    border-right: 1.5px solid #F9F3E8;
+    margin: 30px 0;
 }
 
 .quote1 p {
-    padding-top: 20px;
-    font-size: 18px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    padding: 20px 40px 0 40px;
 }
 
 .quote2 {
-    color: #685b4e;
+    color: #F9F3E8;
     width: 450px;
     height: 200px;
     padding: 10px;
     text-align: center;
+    border-right: 1.5px solid #F9F3E8;
+    margin: 30px 0;
 }
 
 .quote2 p {
-    padding-top: 20px;
-    font-size: 18px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    padding: 20px 40px 0 40px;
 }
 
 .quote3 {
-    color: #685b4e;
+    color: #F9F3E8;
     width: 450px;
     height: 200px;
     padding: 10px;
     text-align: center;
+    margin: 30px 0;
+
 }
 
 .quote3 p {
-    padding-top: 20px;
-    font-size: 18px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    padding: 20px 40px 0 40px;
 }
 
 /*Footer*/
