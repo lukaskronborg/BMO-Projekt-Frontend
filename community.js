@@ -44,7 +44,19 @@ function hentBMOHistorik() {
 
             scores.forEach(item => {
                 const li = document.createElement("li");
-                li.innerText = `${item.sted_navn} – Score: ${item.bmo_score} (Bolle: ${item.bolle}, Ost: ${item.ost}, Smør: ${item.smor})`;
+
+                const overskrift = document.createElement("strong");
+                overskrift.innerText = `${item.sted_navn}: ${item.bmo_score}`;
+
+                const underliste = document.createElement("ul");
+                underliste.innerHTML = `
+                    <li>Bolle: ${item.bolle}</li>
+                    <li>Ost: ${item.ost}</li>
+                    <li>Smør: ${item.smor}</li>
+                `;
+
+                li.appendChild(overskrift);
+                li.appendChild(underliste);
                 liste.appendChild(li);
             });
         });
@@ -95,7 +107,21 @@ function hentKITHistorik() {
 
             scores.forEach(item => {
                 const li = document.createElement("li");
-                li.innerText = `${item.sted_navn} – Score: ${item.KIT_score} (Bolle: ${item.bolle}, Ost: ${item.ost}, Smør: ${item.smor}, Sødt: ${item.sodt}, Kaffe: ${item.kaffe})`;
+
+                const overskrift = document.createElement("strong");
+                overskrift.innerText = `${item.sted_navn}: ${item.KIT_score}`;
+
+                const underliste = document.createElement("ul");
+                underliste.innerHTML = `
+                    <li>Bolle: ${item.bolle}</li>
+                    <li>Ost: ${item.ost}</li>
+                    <li>Smør: ${item.smor}</li>
+                    <li>Sødt: ${item.sodt}</li>
+                    <li>Kaffe: ${item.kaffe}</li>
+                `;
+
+                li.appendChild(overskrift);
+                li.appendChild(underliste);
                 liste.appendChild(li);
             });
         });

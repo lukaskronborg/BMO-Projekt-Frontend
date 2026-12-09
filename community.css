@@ -108,6 +108,20 @@ ul li {
     margin-bottom: 10px;
 }
 
+ul li ul {
+    list-style: disc;
+    margin: 8px 0 0 20px;
+    padding: 0;
+}
+
+ul li ul li {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 2px 0;
+    margin-bottom: 2px;
+}
+
 #KITHistorik li {
     border-left-color: #01402e;
 }
