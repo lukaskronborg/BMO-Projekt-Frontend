@@ -12,6 +12,7 @@ fetch("http://localhost:3000/top5")
             labels: names,
             datasets: [{
                 label: 'BMO Score',
+
                 data: bmoScore,
                 backgroundColor: '#e2833a',
                 hoverBackgroundColor: '#f9a549'
