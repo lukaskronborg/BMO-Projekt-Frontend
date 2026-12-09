@@ -14,8 +14,8 @@ fetch("http://localhost:3000/top5")
                 label: 'BMO Score',
 
                 data: bmoScore,
-                backgroundColor: '#e2833a',
-                hoverBackgroundColor: '#f9a549'
+                backgroundColor: '#685b4e',
+                hoverBackgroundColor: '#ff632d'
             }],
             }
         }
@@ -38,7 +38,8 @@ fetch("http://localhost:3000/top3/kitscore")
                 datasets: [{
                     label: 'KIT Score',
                     data: kitScore,
-                    backgroundColor: '#e2833a'
+                    backgroundColor: '#685b4e',
+                    hoverBackgroundColor: '#ff632d'
                 }]
             },
         });
@@ -61,7 +62,8 @@ fetch("http://localhost:3000/ostetype")
                 datasets: [{
                     label: 'Oste typer',
                     data: antal,
-                    backgroundColor: '#e2833a',
+                    backgroundColor: '#685b4e',
+                    hoverBackgroundColor: '#ff632d'
                 }]
             },
             options: {
@@ -108,7 +110,8 @@ fetch("http://localhost:3000/top5/bydel/" + by)
                 datasets: [{
                     label: "BMO'er per bydel",
                     data: bmoScore,
-                    backgroundColor: '#e2833a',
+                    backgroundColor: '#685b4e',
+                    hoverBackgroundColor: '#ff632d'
                 }]
             },
             options: {
