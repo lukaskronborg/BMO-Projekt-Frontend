@@ -1,32 +1,66 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:wght@400;700&display=swap');
-
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    padding: 30px 20px 60px;
+    padding: 0 20px 60px;
     background-color: #f9f3e8;
     color: #685b4e;
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
     line-height: 1.5;
 }
-
+.bmoLogo {
+    width: 150px;
+    height: 150px;
+    margin-left: 30px;
+    position: absolute;
+}
+.hoved-overskrift {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    letter-spacing: 4px;
+    color: #ff632d;
+}
+/*Nav*/
+nav {
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    letter-spacing: 2px;
+}
+nav a {
+    text-decoration: none;
+    color: #685B4E;
+    margin-bottom: 15px;
+}
+nav a:hover {
+    transform: scale(1.2);
+    color: #ff632d;
+}
+nav a.aktiv-side {
+    color: #ff632d;
+}
 h1 {
-    font-family: 'Caveat Brush', cursive;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     color: #ff632d;
     font-size: 38px;
     margin: 35px 0 10px 0;
 }
+
 
 h1:first-of-type {
     margin-top: 0;
 }
 
 h3 {
-    font-family: 'Caveat Brush', cursive;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     color: #01402e;
     font-size: 26px;
     margin: 25px 0 10px 0;
@@ -124,4 +158,35 @@ ul li ul li {
 
 #KITHistorik li {
     border-left-color: #01402e;
+}
+/*Footer*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 20px 0;
+    border-top: 1.5px solid #685B4E;
+    color: #685B4E;
+}
+
+footer h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #ff632d;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+.ikoner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.ikoner a {
+    transition: 0.3s ease;
+    color: #ff632d;
+}
+
+.ikoner svg:hover {
+    color: #ff632d;
+    transform: scale(1.15);
 }

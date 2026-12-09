@@ -262,37 +262,36 @@ h1 {
     font-size: 18px;
 }
 
-
-/*footer*/
+/*Footer*/
 footer {
     display: flex;
-    justify-content: space-evenly;
-    cursor: pointer;
-    font-size: 15px;
-    border-radius: 15px;
-    padding: 10px 20px;
-    margin-top: 20px;
-
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 20px 0;
+    border-top: 1.5px solid #685B4E;
+    color: #685B4E;
 }
 
-footer a {
-    color: #685b4e;
+footer h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #ff632d;
+    font-size: 25px;
+    letter-spacing: 4px;
 }
-
-footer a:hover {
+.ikoner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.ikoner a {
+    transition: 0.3s ease;
     color: #ff632d;
 }
 
-.contact-links {
-    display: flex;
-    justify-content: space-between;
-}
-.contact-links a {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-decoration: none;
-    gap: 2px;
+.ikoner svg:hover {
+    color: #ff632d;
+    transform: scale(1.15);
 }
 
 @media (max-width: 768px) {

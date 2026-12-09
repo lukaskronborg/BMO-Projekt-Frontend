@@ -1,0 +1,153 @@
+
+html {
+    background-color: #f9f3e8;
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/*nav-bar*/
+header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    top: 0;
+    }
+
+.bmoLogo {
+    height: 90px;
+    width: auto;
+    padding: 20px 30px;
+    margin-left: 30px;
+
+}
+
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-bottom: 0;
+}
+
+nav a {
+    padding: 1rem 1rem;
+    color: #ff632d;
+    text-decoration: none;
+
+}
+
+nav a:hover {
+    color: #685b4e;
+}
+
+/*logo*/
+.bmoLogo {
+    width: 150px;
+    height: 150px;
+}
+
+h1 {
+    color: #ff632d;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 75px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-bottom: 20px;
+}
+
+/*charts design*/
+.middleCharts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1600px;
+    margin: 30px auto;
+    align-items: start;
+}
+
+
+.chartSection h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff632d;
+}
+
+.chartSection p {
+    text-align: center;
+    font-size: 15px;
+    color: #ff632d;
+    padding-bottom: 25px;
+}
+
+.textBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding-bottom: 20px;
+}
+
+button {
+    background-color: #e2833a;
+    border-radius: 20px;
+}
+
+#bydel-title{
+    font-family: 'DM Sans', sans-serif;
+    color: #ff632d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+/*Footer*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 20px 0;
+    border-top: 1.5px solid #685B4E;
+    color: #685B4E;
+}
+
+footer h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #ff632d;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+.ikoner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.ikoner a {
+    transition: 0.3s ease;
+    color: #ff632d;
+}
+
+.ikoner svg:hover {
+    color: #ff632d;
+    transform: scale(1.15);
+}
+
