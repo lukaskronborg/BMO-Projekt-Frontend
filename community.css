@@ -125,3 +125,34 @@ ul li ul li {
 #KITHistorik li {
     border-left-color: #01402e;
 }
+/*Footer*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 30px auto 0;
+    padding: 20px 0;
+    border-top: 1.5px solid #685B4E;
+    color: #685B4E;
+}
+
+footer h2 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #ff632d;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+.ikoner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.ikoner a {
+    transition: 0.3s ease;
+    color: #ff632d;
+}
+
+.ikoner svg:hover {
+    color: #ff632d;
+    transform: scale(1.15);
+}
