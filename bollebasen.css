@@ -187,3 +187,52 @@ footer h2 {
     transform: scale(1.15);
 }
 
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 35px;
+        letter-spacing: 2px;
+        text-align: center;
+    }
+
+    .bmoLogo {
+        position: static;
+        display: block;
+        width: 80px;
+        height: 80px;
+        margin: 10px auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .intro {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .chartSection {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 25px;
+    }
+
+    .middleCharts {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 25px;
+    }
+
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
