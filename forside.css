@@ -63,9 +63,81 @@ nav a.aktiv-side {
 
 /*bedste BMO*/
 .bedste-bmo {
-    background-color: #e2833a;
-    color: #685b4e;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
+
+/* Ost */
+.ost {
+    width: 380px;
+    height: 380px;
+    background: #ffdf24;
+    border-radius: 10px;
+
+    /* Oste huller */
+    mask:
+            radial-gradient(circle 45px at 25% 0%, transparent 98%, black 100%),
+            radial-gradient(circle 48px at 100% 25%, transparent 98%, black 100%),
+            radial-gradient(circle 42px at 0% 63%, transparent 98%, black 100%),
+            radial-gradient(circle 55px at 40% 100%, transparent 98%, black 100%),
+            radial-gradient(circle 17px at 65% 23%, transparent 98%, black 100%),
+            radial-gradient(circle 26px at 30% 43%, transparent 98%, black 100%),
+            radial-gradient(circle 13px at 48% 80%, transparent 98%, black 100%),
+            radial-gradient(circle 42px at 76% 66%, transparent 98%, black 100%);
+
+    mask-composite: intersect;
+}
+
+.cheeseReveal {
+    opacity: 0;
+    transform: translateY(-500px) scale(3) rotate(-180deg);
+}
+
+.cheeseReveal.active {
+    animation: cheeseFall 3s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+}
+
+@keyframes cheeseFall {
+
+    /* Start position */
+    0% {
+        opacity: 0;
+        transform: translateY(-500px) scale(6) rotate(-180deg);
+    }
+
+
+    60% {
+        opacity: 1;
+        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+    }
+
+    75% {
+        opacity: 1;
+        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+    }
+
+    /* Slut position */
+    100% {
+        opacity: 1;
+        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+    }
+}
+
+.animation.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ostTekstFelt {
+    display: flex;
+    width: 500px;
+    height: 400px;
+    background-color: #F0E4D2;
+    border-radius: 30px;
+    position: relative;
+}
+
 
 /*Spin the wheel*/
 #spinTheWheel {
