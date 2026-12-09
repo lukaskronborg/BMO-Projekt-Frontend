@@ -220,3 +220,14 @@ document.addEventListener("DOMContentLoaded", () => {
  })
 
 
+// Oste animation //
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const cheese = document.querySelector(".cheeseReveal");
+
+    setTimeout(() => {
+        cheese.classList.add("active");
+    }, 2000);
+
+});
