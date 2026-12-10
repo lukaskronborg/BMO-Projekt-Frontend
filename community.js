@@ -128,9 +128,100 @@ function hentKITHistorik() {
 }
 
 hentKITHistorik();
+//Poll fetch (har fået hjælp fra YouTube videoer)
+const byerAfstemning = document.querySelector("#byer-til-afstemning")
+const stemmeliste = document.querySelector("#stemmeListe")
+const stemmeBekræftelse = document.querySelector("#stemme-bekræftelse")
+const stemmeInformation = document.querySelector("#stemme-information")
 
+const hentKommendeBesøg = () => {
+    fetch("http://localhost:3000/kommende-besoeg")
+        .then(response => response.json())
+        .then(besoeg => {
+            const dropDown = byerAfstemning.value
+            const filtreret = besoeg.filter(bageri => {
+                if (bageri.by === dropDown) {
+                    return true
+                }
+            })
+            stemmeliste.innerHTML = ""
+            filtreret.forEach(bageri => {
+                let hjerte = "🤎"
+                let stemmeTrykketPå = ""
+                const tidligereStemme = localStorage.getItem("stemme")
+                if (tidligereStemme === String(bageri.id)) {
+                    hjerte = "🧡"
+                    stemmeTrykketPå = "aktiv-stemme"
+                    stemmeBekræftelse.textContent = `Din stemme på ${bageri.navn} er registreret! 🧡`
+                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
+                }
+                stemmeliste.innerHTML += `<div class="hele-stemme-området ${stemmeTrykketPå}" data-id="${bageri.id}"><p>${bageri.navn}</p><span class="antal-stemmer">${bageri.stemmer}</span> <button class="hjerte-knappen">${hjerte}</button> </div>`
+            })
+            const hjerteKnappen = document.querySelectorAll(".hele-stemme-området")
+            hjerteKnappen.forEach(knap => {
+                knap.addEventListener("click", () => {
+                    const id = knap.dataset.id
+                    const tidligereStemme = localStorage.getItem("stemme")
+                    const bageriNavn = knap.querySelector("p").textContent
+                    if (tidligereStemme === null) {
+                        fetch(`http://localhost:3000/stem/${id}`, {
+                            method: "POST"
+                        })
+                            .then(response => {
+                                if (response.ok) {
+                                    localStorage.setItem("stemme", id)
+                                    stemmeBekræftelse.textContent = `Din stemme på ${bageriNavn} er registreret! 🧡`
+                                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
 
-//Fetch ny anbefalingg
+                                    hentKommendeBesøg()
+                                }
+                            })
+                    }
+                    else if (tidligereStemme === id) {
+                        fetch(`http://localhost:3000/stem/${id}`, {
+                            method: "DELETE"
+                        })
+                            .then(response => {
+                                if (response.ok) {
+                                    localStorage.removeItem("stemme")
+                                    stemmeBekræftelse.textContent = `Din stemme på ${bageriNavn} er fjernet`
+                                    hentKommendeBesøg()
+                                }
+                            })
+                    }
+                    else {
+                        fetch(`http://localhost:3000/stem/${tidligereStemme}`, {
+                            method: "DELETE"
+                        })
+                            .then(response => {
+                                if (response.ok) {
+                                    localStorage.removeItem("stemme")
+                                    fetch(`http://localhost:3000/stem/${id}`, {
+                                        method: "POST"
+                                    })
+                                        .then(response => {
+                                            if (response.ok) {
+                                                localStorage.setItem("stemme", id)
+                                                stemmeBekræftelse.textContent = `Din stemme på ${bageriNavn} er registreret! 🧡`
+                                                stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
+                                                hentKommendeBesøg()
+                                            }
+                                        })
+
+                                }
+                            })
+                    }
+                })
+            })
+
+        })
+}
+byerAfstemning.addEventListener("change", () => {
+    hentKommendeBesøg()
+})
+hentKommendeBesøg()
+
+//Fetch ny anbefaling
 const anbefalingKnap = document.querySelector("#sendAnbefalingBtn");
 
 anbefalingKnap.addEventListener("click", function() {
