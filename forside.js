@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     requestAnimationFrame(() => {
         document.body.className = "visible";
     });
-
+// Inspiration til hjulet fra: https://github.com/Cosaslearning/spin-wheel.git m. hjælp fra ChatGPT //
 });
 // Query selects til hjulet //
     const spinBtn = document.querySelector("#spinBtn");
