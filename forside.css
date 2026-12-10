@@ -70,6 +70,8 @@ nav a.aktiv-side {
 
 /* Ost */
 .ost {
+    z-index: 2;
+    position: absolute;
     width: 380px;
     height: 380px;
     background: #ffdf24;
@@ -77,14 +79,19 @@ nav a.aktiv-side {
 
     /* Oste huller */
     mask:
-            radial-gradient(circle 45px at 25% 0%, transparent 98%, black 100%),
-            radial-gradient(circle 48px at 100% 25%, transparent 98%, black 100%),
-            radial-gradient(circle 42px at 0% 63%, transparent 98%, black 100%),
-            radial-gradient(circle 55px at 40% 100%, transparent 98%, black 100%),
-            radial-gradient(circle 17px at 65% 23%, transparent 98%, black 100%),
-            radial-gradient(circle 26px at 30% 43%, transparent 98%, black 100%),
-            radial-gradient(circle 13px at 48% 80%, transparent 98%, black 100%),
-            radial-gradient(circle 42px at 76% 66%, transparent 98%, black 100%);
+
+            radial-gradient(circle 18px at 25% 0%, transparent 98%, black 100%),
+            radial-gradient(circle 60px at 90% 0%, transparent 98%, black 100%),
+            radial-gradient(circle 30px at 0% 63%, transparent 98%, black 100%),
+            radial-gradient(circle 20px at 20% 100%, transparent 98%, black 100%),
+            /* Juno cirkel */
+            radial-gradient(circle 40px at 65% 23%, transparent 98%, black 100%),
+            /* Er cirkel */
+            radial-gradient(circle 28px at 28% 25%, transparent 98%, black 100%),
+            /* #1 cirkel */
+            radial-gradient(circle 30px at 45% 85%, transparent 98%, black 100%),
+            /* Nummer cirkel */
+            radial-gradient(circle 52px at 78% 72%, transparent 98%, black 100%);
 
     mask-composite: intersect;
 }
@@ -109,18 +116,18 @@ nav a.aktiv-side {
 
     60% {
         opacity: 1;
-        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+        transform: translateY(5px) translateX(20px) scale(1) rotate(330deg);
     }
 
     75% {
         opacity: 1;
-        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+        transform: translateY(5px) translateX(20px) scale(1) rotate(330deg);
     }
 
     /* Slut position */
     100% {
         opacity: 1;
-        transform: translateY(5px) translateX(20px) scale(1) rotate(360deg);
+        transform: translateY(5px) translateX(20px) scale(1) rotate(330deg);
     }
 }
 
@@ -130,16 +137,40 @@ nav a.aktiv-side {
 }
 
 .ostTekstFelt {
+    position: relative;
     display: flex;
     width: 500px;
     height: 400px;
-    background-color: #F0E4D2;
     border-radius: 30px;
     position: relative;
 }
 
+.underOstTekst {
+    position: relative;
+    z-index: 1;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    color: #685b4e;
+    mask-image: linear-gradient(
+            to right,
+            transparent,
+            black 15%,
+            black 85%,
+            transparent
+    );
+}
 
-/*Spin the wheel*/
+.boldTekst {
+    font-weight: bold;
+    font-size: 20px;
+    transition: color 0.8s ease;
+}
+.boldTekst.active {
+    color: #ff632d;
+}
+
+
+/* ///// SPIN THE WHEEL ///// */
 #spinTheWheel {
     display: grid;
     grid-template-columns: 1fr 1fr;

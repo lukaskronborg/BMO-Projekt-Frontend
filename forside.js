@@ -225,9 +225,13 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
 
     const cheese = document.querySelector(".cheeseReveal");
+    const junoTekst = document.querySelectorAll(".boldTekst");
 
     setTimeout(() => {
         cheese.classList.add("active");
+        junoTekst.forEach(ord => {
+            ord.classList.add("active")
+        })
     }, 2000);
 
 });
