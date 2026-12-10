@@ -11,11 +11,13 @@ body {
     font-size: 16px;
     line-height: 1.5;
 }
+
 .bmoLogo {
+    position: absolute;
+    top: 20px;
+    left: 30px;
     width: 150px;
     height: 150px;
-    margin-left: 30px;
-    position: absolute;
 }
 .hoved-overskrift {
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
