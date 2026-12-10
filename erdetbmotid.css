@@ -6,10 +6,9 @@ body {
             radial-gradient(#ff632d 2px, transparent 2px);
     background-size: 90px 90px;
     background-position: 0 0, 45px 45px;
-    color: #01402E;
     font-family: 'DM Sans', sans-serif;
     min-height: 100vh;
-    padding: 20px 20px 60px;
+    padding: 20px 20px 0;
     font-size: 16px;
     line-height: 1.5;
     display: flex;
@@ -24,7 +23,15 @@ body {
     width: 150px;
     height: 150px;
 }
-
+h1 {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    letter-spacing: 4px;
+    color: #FF632D;
+}
 nav {
     font-family: 'DM Sans', sans-serif;
     display: flex;
@@ -33,7 +40,6 @@ nav {
     font-size: 20px;
     transition: transform 0.3s ease;
     letter-spacing: 2px;
-    margin-top: 110px;
 }
 
 nav a {
@@ -50,37 +56,62 @@ nav a:hover {
 nav a.aktiv-side {
     color: #ff632d;
 }
-
+#intro {
+    background-color: #F0E4D2;
+    color: #685B4E;
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+#intro h2 {
+    color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 25px;
+    margin: 0 0 10px 0;
+}
+#intro p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 10px auto;
+    font-family: 'DM sans', sans-serif;
+}
 .container {
     text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-top: 140px;
-    margin-bottom: 80px;
+    margin-top: 40px;
+    margin-bottom: 60px;
 }
 
 .bmo-knap {
     font-family: 'Caveat Brush', 'Marker Felt', 'Comic Sans MS', cursive;
     font-size: 3rem;
     background-color: #FF632D;
-    color: #F9F3E8;
-    border: 3px solid #01402E;
+    color: #F0E4D2;
+    border: none;
     border-radius: 16px;
     padding: 18px 36px;
+    transition: transform 0.3s ease;
 }
 
 .bmo-knap:hover {
-    background-color: #E2833A;
+    background-color: #685B4E;
+    transform: scale(1.2);
+
 }
 
 .svar-boks {
     margin-top: 30px;
     background-color: #F0E4D2;
-    border: 3px solid #685B4E;
-    border-radius: 16px;
     padding: 25px;
+    border: none;
+    border-radius: 20px;
 }
 
 .skjult {
@@ -97,7 +128,7 @@ nav a.aktiv-side {
 .svar-tekst {
     font-size: 1.2rem;
     line-height: 1.5;
-    color: #01402E;
+    color:#685B4E;
 }
 
 /*Footer*/
@@ -128,4 +159,112 @@ footer h2 {
 .ikoner a {
     transition: 0.3s ease;
     color: #ff632d;
+}
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px 15px 0;
+        background-size: 60px 60px;
+        background-position: 0 0, 30px 30px;
+    }
+
+    .bmoLogo {
+        position: static;
+        display: block;
+        width: 80px;
+        height: 80px;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 40px;
+        letter-spacing: 2px;
+        text-align: center;
+        margin: 0 0 15px;
+        line-height: 1.2;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 15px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        margin-bottom: 5px;
+    }
+
+    nav a:hover {
+        transform: none;
+    }
+
+    #intro {
+        width: 100%;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+
+    #intro h2 {
+        font-size: 22px;
+    }
+
+    #intro p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 100%;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .bmo-knap {
+        font-size: 2rem;
+        padding: 15px 25px;
+        max-width: 100%;
+    }
+
+    .bmo-knap:hover {
+        transform: none;
+    }
+
+    .svar-boks {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 20px 15px;
+        margin-top: 25px;
+    }
+
+    .svar-ja {
+        font-size: 3.5rem;
+        margin: 10px 0;
+    }
+
+    .svar-tekst {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    footer {
+        width: 100%;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    footer h2 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .ikoner {
+        gap: 15px;
+    }
+
+    .ikoner svg {
+        width: 25px;
+        height: 25px;
+    }
 }

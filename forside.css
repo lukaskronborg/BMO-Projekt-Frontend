@@ -170,7 +170,7 @@ nav a.aktiv-side {
 }
 
 
-/* ///// SPIN THE WHEEL ///// */
+/*SPIN THE WHEEL*/
 #spinTheWheel {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -374,13 +374,217 @@ footer h2 {
     transform: scale(1.15);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0 15px;
+    }
+
+    .bmoLogo {
+        position: static;
+        display: block;
+        width: 80px;
+        height: 80px;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 40px;
+        letter-spacing: 2px;
+        margin: 0 0 15px;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 15px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        margin-bottom: 5px;
+    }
+
+
+    .slogan h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .bedste-bmo {
+        width: 100%;
+        align-items: center;
+    }
+
+    .ostTekstFelt {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 340px;
+        overflow: hidden;
+    }
+
+    .ost {
+        width: min(65vw, 270px);
+        height: min(65vw, 270px);
+        left: 50%;
+        top: 50%;
+        translate: -50% -50%;
+
+        mask:
+                radial-gradient(circle 12px at 25% 0%, transparent 98%, black 100%),
+                radial-gradient(circle 35px at 90% 0%, transparent 98%, black 100%),
+                radial-gradient(circle 18px at 0% 63%, transparent 98%, black 100%),
+                radial-gradient(circle 12px at 20% 100%, transparent 98%, black 100%),
+                radial-gradient(circle 25px at 65% 23%, transparent 98%, black 100%),
+                radial-gradient(circle 18px at 28% 25%, transparent 98%, black 100%),
+                radial-gradient(circle 20px at 45% 85%, transparent 98%, black 100%),
+                radial-gradient(circle 32px at 78% 72%, transparent 98%, black 100%);
+
+        mask-composite: intersect;
+    }
+
+    .cheeseReveal {
+        transform: translateY(-300px) scale(1.5) rotate(-180deg);
+    }
+
+    .cheeseReveal.active {
+        animation: cheeseFallMobil 3s ease forwards;
+    }
+
+    @keyframes cheeseFallMobil {
+        0% {
+            opacity: 0;
+            transform: translateY(-300px) scale(1.5) rotate(-180deg);
+        }
+
+        60% {
+            opacity: 1;
+            transform: translateY(0) scale(1) rotate(330deg);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0) scale(1) rotate(330deg);
+        }
+    }
+
+    .underOstTekst {
+        font-size: 13px;
+    }
+
+    .boldTekst {
+        font-size: 17px;
+    }
+
     #spinTheWheel {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         padding: 20px;
+        gap: 25px;
+        margin: 20px auto;
+    }
+
+    #selve-indholdet h2 {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    #selve-indholdet h1 {
+        font-size: 30px;
+        text-align: left;
+    }
+
+    #selve-indholdet p {
+        font-size: 14px;
     }
 
     .wheelContainer {
+        width: 100%;
         max-width: 300px;
+    }
+
+    #spinWheel {
+        max-width: 100%;
+    }
+
+    .de-to-knapper {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #byInput,
+    #spinBtn {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 12px;
+        font-size: 16px;
+    }
+
+    #resultatText {
+        font-size: 15px;
+    }
+
+    #resultatText strong {
+        font-size: 30px;
+    }
+
+    .quotes {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+    }
+
+    .quote1,
+    .quote2,
+    .quote3 {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 20px 10px;
+        border-right: none;
+    }
+
+    .quote1,
+    .quote2 {
+        border-bottom: 1.5px solid #F9F3E8;
+    }
+
+    .quotes h2 {
+        font-size: 25px;
+        margin: 0 0 10px;
+    }
+
+    .quote1 p,
+    .quote2 p,
+    .quote3 p {
+        padding: 10px 0;
+        font-size: 12px;
+    }
+
+    footer {
+        width: 100%;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    footer h2 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .ikoner {
+        gap: 15px;
+    }
+
+    .ikoner svg {
+        width: 25px;
+        height: 25px;
     }
 }

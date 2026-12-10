@@ -260,11 +260,14 @@ footer h2 {
     }
     nav {
         flex-wrap: wrap;
-        font-size: 13px;
-        gap: 10px;
+        justify-content: center;
+        gap: 10px 15px;
+        font-size: 12px;
+        letter-spacing: 1px;
     }
+
     nav a {
-        padding: 10px;
+        margin-bottom: 5px;
     }
     body {
         padding: 10px;

@@ -60,7 +60,7 @@ fetch("http://localhost:3000/ostetype")
             data: {
                 labels: osteNavn,
                 datasets: [{
-                    label: 'Oste typer',
+                    label: 'Ostetyper',
                     data: antal,
                     backgroundColor: '#685b4e',
                     hoverBackgroundColor: '#ff632d'
@@ -108,7 +108,7 @@ fetch("http://localhost:3000/top5/bydel/" + by)
             data: {
                 labels: bydelNavn,
                 datasets: [{
-                    label: "BMO'er per bydel",
+                    label: "TOP 5 BMO-STEDER PER BYDEL",
                     data: bmoScore,
                     backgroundColor: '#685b4e',
                     hoverBackgroundColor: '#ff632d'

@@ -26,28 +26,27 @@ h1 {
     position: absolute;
 }
 
-    nav {
-        font-family: 'DM Sans', sans-serif;
-        display: flex;
-        justify-content: center;
-        gap: 50px;
-        font-size: 20px;
-        transition: transform 0.3s ease;
-        letter-spacing: 2px;
-
-    }
-    nav a {
-        text-decoration: none;
-        color: #685B4E;
-        margin-bottom: 15px;
-    }
-    nav a:hover {
-        transform: scale(1.2);
-        color: #ff632d;
-    }
-    nav a.aktiv-side {
-        color: #ff632d;
-    }
+nav {
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+    letter-spacing: 2px;
+}
+nav a {
+    text-decoration: none;
+    color: #685B4E;
+    margin-bottom: 15px;
+}
+nav a:hover {
+    transform: scale(1.2);
+    color: #ff632d;
+}
+nav a.aktiv-side {
+    color: #ff632d;
+}
 /*intro*/
 .intro {
     background-color: #F0E4D2;
@@ -90,6 +89,7 @@ h1 {
     font-size: 24px;
     font-weight: bold;
     color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
 }
 
 .chartSection p {
@@ -109,7 +109,7 @@ h1 {
 }
 
 button {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     font-weight: bold;
     font-size: 15px;
     color: #f9f3e8;
@@ -131,7 +131,7 @@ button:hover {
 input {
     font-family: 'DM Sans', sans-serif;
     font-size: 15px;
-    color: #01402e;
+    color: #685B4E;
     background-color: #fffdf9;
     border: 2px solid #e6dccb;
     border-radius: 10px;
@@ -141,7 +141,7 @@ input {
 
 input:focus {
     outline: none;
-    border-color: #01402e;
+    border-color: #685B4E;
 }
 
 
@@ -205,9 +205,14 @@ footer h2 {
 
     nav {
         flex-wrap: wrap;
-        gap: 15px;
-        font-size: 14px;
+        justify-content: center;
+        gap: 10px 15px;
+        font-size: 12px;
         letter-spacing: 1px;
+    }
+
+    nav a {
+        margin-bottom: 5px;
     }
 
     .intro {

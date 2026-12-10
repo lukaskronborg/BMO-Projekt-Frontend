@@ -148,7 +148,7 @@ textarea {
     margin-left: 3px;
     margin-bottom: -5px;
 }
-button {
+#sendAnbefalingBtn, #beregnKITbtn, #beregnBMObtn{
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     font-weight: bold;
     font-size: 15px;
@@ -163,9 +163,70 @@ button {
     margin-bottom: 11px;
 }
 
-button:hover {
+#sendAnbefalingBtn:hover, #beregnKITbtn:hover, #beregnBMObtn:hover {
     transform: scale(1.2);
 }
+
+/*Stemmefelt*/
+#stemmeListe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.hele-stemme-området {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #F0E4D2;
+    gap: 15px;
+    border-radius: 20px;
+    padding: 5px 20px 5px 20px;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+
+}
+.aktiv-stemme {
+    border: 1.5px solid #FF632D;
+    background-color: #FFE1CF;
+}
+.hele-stemme-området p {
+    margin: 0;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    color: #FF632D;
+    font-size: 14px;
+
+}
+.hjerte-knappen {
+    border: none;
+    background-color: transparent;
+}
+#byer-til-afstemning {
+    background-color: #F9F3E8;
+    color: #685B4E;
+    padding: 12px 25px;
+    border: 3px solid #F0E4D2;
+    font-size: 14px;
+    cursor: pointer;
+    height: 45px;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+    margin: 20px auto;
+}
+#stemme-bekræftelse {
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    font-size: 17px;
+    margin-top: 20px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+#stemme-information {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    margin-top: 10px;
+
+}
+
 
 #resultat,
 #resultat2,
@@ -274,19 +335,28 @@ footer h2 {
     }
 
     .bmoLogo {
+        position: static;
         width: 80px;
         height: 80px;
+        margin: 0;
     }
 
     .hoved-overskrift {
         font-size: 40px;
         letter-spacing: 2px;
+        margin: 0 0 15px;
     }
 
     nav {
-        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 15px;
         font-size: 12px;
         letter-spacing: 1px;
+    }
+
+    nav a {
+        margin-bottom: 5px;
     }
 
     #intro,
@@ -367,5 +437,12 @@ footer h2 {
 
     .ikoner {
         gap: 15px;
+    }
+    .scoreFelter input {
+        width: 100% !important;
+    }
+
+    textarea {
+        max-width: 100%;
     }
 }
