@@ -11,7 +11,7 @@ fetch("http://localhost:3000/top5")
         data: {
             labels: names,
             datasets: [{
-                label: 'BMO Score',
+                label: 'BMO-score',
 
                 data: bmoScore,
                 backgroundColor: '#685b4e',
@@ -36,7 +36,7 @@ fetch("http://localhost:3000/top3/kitscore")
             data: {
                 labels: names2,
                 datasets: [{
-                    label: 'KIT Score',
+                    label: 'KIT-score',
                     data: kitScore,
                     backgroundColor: '#685b4e',
                     hoverBackgroundColor: '#ff632d'

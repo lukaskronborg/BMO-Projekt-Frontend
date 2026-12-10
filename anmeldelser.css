@@ -183,7 +183,8 @@ nav a.aktiv-side {
     border-radius: 10px;
     font-weight: bold;
     text-align: center;
-    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+    letter-spacing: 3.5px;
 }
 #modalCaption {
     font-size: 14px;

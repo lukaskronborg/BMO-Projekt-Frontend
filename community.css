@@ -196,7 +196,7 @@ textarea {
     margin: 0;
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     color: #FF632D;
-    font-size: 14px;
+    font-size: 18px;
 
 }
 .hjerte-knappen {
@@ -217,7 +217,7 @@ textarea {
 }
 #stemme-bekræftelse {
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
-    font-size: 17px;
+    font-size: 19px;
     margin-top: 20px;
     font-weight: bold;
     margin-bottom: 0;

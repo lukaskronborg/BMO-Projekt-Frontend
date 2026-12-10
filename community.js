@@ -128,7 +128,7 @@ function hentKITHistorik() {
 }
 
 hentKITHistorik();
-//Poll fetch (har fået hjælp fra YouTube videoer)
+//Poll fetch (har fået hjælp fra YouTube videoer og sparret med ChatGPT)
 const byerAfstemning = document.querySelector("#byer-til-afstemning")
 const stemmeliste = document.querySelector("#stemmeListe")
 const stemmeBekræftelse = document.querySelector("#stemme-bekræftelse")
@@ -153,7 +153,7 @@ const hentKommendeBesøg = () => {
                     hjerte = "🧡"
                     stemmeTrykketPå = "aktiv-stemme"
                     stemmeBekræftelse.textContent = `Din stemme på ${bageri.navn} er registreret! 🧡`
-                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
+                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme."
                 }
                 stemmeliste.innerHTML += `<div class="hele-stemme-området ${stemmeTrykketPå}" data-id="${bageri.id}"><p>${bageri.navn}</p><span class="antal-stemmer">${bageri.stemmer}</span> <button class="hjerte-knappen">${hjerte}</button> </div>`
             })
@@ -171,7 +171,7 @@ const hentKommendeBesøg = () => {
                                 if (response.ok) {
                                     localStorage.setItem("stemme", id)
                                     stemmeBekræftelse.textContent = `Din stemme på ${bageriNavn} er registreret! 🧡`
-                                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
+                                    stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme."
 
                                     hentKommendeBesøg()
                                 }
@@ -203,7 +203,7 @@ const hentKommendeBesøg = () => {
                                             if (response.ok) {
                                                 localStorage.setItem("stemme", id)
                                                 stemmeBekræftelse.textContent = `Din stemme på ${bageriNavn} er registreret! 🧡`
-                                                stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme"
+                                                stemmeInformation.textContent = "Du kan altid ændre eller fjerne din stemme."
                                                 hentKommendeBesøg()
                                             }
                                         })

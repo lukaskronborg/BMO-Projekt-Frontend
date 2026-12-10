@@ -49,7 +49,7 @@ const getAllBMOPlaces = () => {
             })
             const guldIkon = L.icon({
                 iconUrl: "ikoner/guld.png",
-                iconSize: [32, 32]
+                iconSize: [40, 40]
             })
 
             const sølvIkon = L.icon({
@@ -59,7 +59,7 @@ const getAllBMOPlaces = () => {
 
             const bronzeIkon = L.icon({
                 iconUrl: "ikoner/medalje-3.png",
-                iconSize: [32, 32]
+                iconSize: [27, 27]
             })
 const markerLayer = L.layerGroup().addTo(map)
 
