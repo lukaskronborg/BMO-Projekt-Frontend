@@ -17,7 +17,18 @@ fetch("http://localhost:3000/top5")
                 backgroundColor: '#685b4e',
                 hoverBackgroundColor: '#ff632d'
             }],
+            },
+        options: {
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 6,
+                    ticks: {
+                        stepSize: 0.5
+                    }
+                }
             }
+        }
         }
     );
 })
@@ -42,6 +53,17 @@ fetch("http://localhost:3000/top3/kitscore")
                     hoverBackgroundColor: '#ff632d'
                 }]
             },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 6,
+                        ticks: {
+                            stepSize: 0.5
+                        }
+                    }
+                }
+            }
         });
     })
 
@@ -108,7 +130,7 @@ fetch("http://localhost:3000/top5/bydel/" + by)
             data: {
                 labels: bydelNavn,
                 datasets: [{
-                    label: "TOP 5 BMO-STEDER PER BYDEL",
+                    label: "Bedste BMO",
                     data: bmoScore,
                     backgroundColor: '#685b4e',
                     hoverBackgroundColor: '#ff632d'
@@ -117,7 +139,11 @@ fetch("http://localhost:3000/top5/bydel/" + by)
             options: {
                 scales: {
                     y: {
-                        beginAtZero: true
+                        beginAtZero: true,
+                        max: 6,
+                        ticks: {
+                            stepSize: 0.5
+                        }
                     }
                 }
             }

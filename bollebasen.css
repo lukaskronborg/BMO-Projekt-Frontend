@@ -78,17 +78,26 @@ nav a.aktiv-side {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-    width: 100%;
+    width: 95%;
     max-width: 1600px;
-    margin: 30px auto;
     align-items: start;
+    margin: 20px auto;
+    padding: 25px 30px;
+    color: #ff632d;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+}
+
+.middleCharts h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
 .chartSection h2 {
     text-align: center;
-    font-size: 24px;
     font-weight: bold;
+    margin-top: 5px;
     color: #ff632d;
     font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
 }
@@ -98,6 +107,11 @@ nav a.aktiv-side {
     font-size: 15px;
     color: #ff632d;
     padding-bottom: 25px;
+}
+
+.chartSection {
+    margin: 20px auto;
+    padding: 25px 30px;
 }
 
 .textBox {
@@ -148,7 +162,7 @@ input:focus {
 
 
 #bydel-title{
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
     color: #ff632d;
     display: flex;
     justify-content: center;
