@@ -18,8 +18,8 @@
         <a href="bollemap.html">BOLLEMAP</a>
         <a href="anmeldelser.html" >ANMELDELSER</a>
         <a href="bollebasen.html">BOLLEBASEN</a>
-        <a href="community.html"class="aktiv-side">COMMUNITY</a>
-        <a href="erdetbmotid.html">ER DET BMO-TID?</a>
+        <a href="community.html"class="aktiv-side">FÆLLESSKAB</a>
+        <a href="erdetbmotid.html">BOLLE ELLER EJ?</a>
     </nav>
 </header>
 <div id="intro">
@@ -29,6 +29,8 @@
         om din BMO-smag er i verdensklasse – eller bare en tør bolle med drømme. </p>
 </div>
 <div class="alt-indhold">
+    <div class="bmo-score-sektion">
+        <div class="bmo-beregning">
     <h1> Udregn din egen BMO-score!</h1>
     <p>Er bollen sprød, smørret tilpas saltet og osten helt perfekt?
         Giv dine point, og find din samlede BMO-score.</p>
@@ -58,6 +60,33 @@
         <summary>Vis / skjul BMO-scores</summary>
         <ul id="bmoHistorik"></ul>
     </details>
+        </div>
+        <!-- Har googlet mig frem til hvordan man laver en matematisk formel -->
+            <div class="bmo-formel">
+                <h3>Formlen bag BMO-scoren</h3>
+                <math display="block">
+                    <mfrac>
+                        <mrow>
+                            <mn>3</mn><mo>·</mo><mi>Bolle</mi>
+                            <mo>+</mo>
+                            <mn>2</mn><mo>·</mo><mi>Ost</mi>
+                            <mo>+</mo>
+                            <mn>1</mn><mo>·</mo><mi>Smør</mi>
+                        </mrow>
+                        <mn>6</mn>
+                    </mfrac>
+                    <mo>−</mo>
+                    <mfrac>
+                        <mrow>
+                            <mi>max</mi><mo>−</mo><mi>min</mi>
+                        </mrow>
+                        <mn>12</mn>
+                    </mfrac>
+                </math>
+                <p>Bollen vægter højest, efterfulgt af osten og smørret.
+                    Forskellen mellem højeste og laveste point trækker ned i scoren.</p>
+            </div>
+    </div>
 
 <hr>
 

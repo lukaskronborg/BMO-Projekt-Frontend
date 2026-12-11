@@ -141,7 +141,37 @@ textarea {
     gap: 5px;
 
 }
+.bmo-score-sektion {
+    display: flex;
+    gap: 30px;
+}
+.bmo-beregning {
+    flex: 2;
+}
 
+.bmo-formel {
+    flex: 1;
+    background-color: #F0E4D2;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    align-self: center;
+    color: #FF632D;
+}
+.bmo-formel h3 {
+    color: #ff632d;
+    font-size: 25px;
+    margin-top: 0;
+}
+.bmo-formel math {
+    font-size: 20px;
+    color: #685B4E;
+}
+.bmo-formel p {
+    font-size: 12px;
+    margin-top: 10px;
+    font-family: 'Caveat Brush', Marker Felt, Comic Sans MS, cursive;
+}
 .scoreFelter label {
     font-family: 'DM Sans', sans-serif;
     font-size: 14px;

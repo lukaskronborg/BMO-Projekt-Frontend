@@ -232,6 +232,6 @@ document.addEventListener("DOMContentLoaded", () => {
         junoTekst.forEach(ord => {
             ord.classList.add("active")
         })
-    }, 2000);
+    }, 500);
 
 });
