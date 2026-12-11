@@ -226,10 +226,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const cheese = document.querySelector(".cheeseReveal");
     const junoTekst = document.querySelectorAll(".boldTekst");
+    const nummer = document.querySelectorAll(".boldTekst-nummer")
 
     setTimeout(() => {
         cheese.classList.add("active");
         junoTekst.forEach(ord => {
+            ord.classList.add("active")
+        })
+        nummer.forEach(ord => {
             ord.classList.add("active")
         })
     }, 500);

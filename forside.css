@@ -237,6 +237,14 @@ nav a.aktiv-side {
 .boldTekst.active {
     color: #ff632d;
 }
+.boldTekst-nummer {
+    font-weight: bold;
+    font-size: 35px;
+    transition: color 0.8s ease;
+}
+.boldTekst-nummer.active {
+    color: #ff632d;
+}
 
 
 /*SPIN THE WHEEL*/
@@ -449,10 +457,15 @@ footer h2 {
         box-sizing: border-box;
     }
 
+    html {
+        overflow-x: clip;
+    }
+
     body {
         margin: 0 15px;
     }
 
+    /* Logo og navigation */
     .bmoLogo {
         position: static;
         display: block;
@@ -480,45 +493,103 @@ footer h2 {
         margin-bottom: 5px;
     }
 
-
     .slogan h2 {
         font-size: 22px;
         text-align: center;
     }
 
-    .bedste-bmo {
+    /* Intro */
+    #intro {
         width: 100%;
+        padding: 20px;
+    }
+
+    /* Bedste BMO */
+    .bedste-bmo {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 20px;
         align-items: center;
     }
 
-    .ostTekstFelt {
-        width: 100%;
-        max-width: 400px;
+    .bedste-bmo h2 {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: center;
+        text-align: center;
+    }
+
+    .junoReveal {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: center;
+    }
+
+    .juno-logo {
+        width: 230px;
+        max-width: 100%;
         height: auto;
-        min-height: 340px;
-        overflow: hidden;
+    }
+
+    /* Ost og tekstfelt */
+    .ostTekstFelt {
+        container-type: inline-size;
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 5 / 4;
+        overflow: visible;
     }
 
     .ost {
-        width: min(65vw, 270px);
-        height: min(65vw, 270px);
-        left: 50%;
-        top: 50%;
-        translate: -50% -50%;
+        width: 76cqw;
+        height: 76cqw;
+        border-radius: 2cqw;
+        left: 0;
+        top: 0;
+        translate: none;
 
         mask:
-                radial-gradient(circle 12px at 25% 0%, transparent 98%, black 100%),
-                radial-gradient(circle 35px at 90% 0%, transparent 98%, black 100%),
-                radial-gradient(circle 18px at 0% 63%, transparent 98%, black 100%),
-                radial-gradient(circle 12px at 20% 100%, transparent 98%, black 100%),
-                radial-gradient(circle 25px at 65% 23%, transparent 98%, black 100%),
-                radial-gradient(circle 18px at 28% 25%, transparent 98%, black 100%),
-                radial-gradient(circle 20px at 45% 85%, transparent 98%, black 100%),
-                radial-gradient(circle 32px at 78% 72%, transparent 98%, black 100%);
+                radial-gradient(circle 3.6cqw at 25% 0%, transparent 98%, black 100%),
+                radial-gradient(circle 12cqw at 90% 0%, transparent 98%, black 100%),
+                radial-gradient(circle 6cqw at 0% 63%, transparent 98%, black 100%),
+                radial-gradient(circle 4cqw at 20% 100%, transparent 98%, black 100%),
+
+                    /* JUNO */
+                radial-gradient(circle 8cqw at 65% 23%, transparent 98%, black 100%),
+
+                    /* ER */
+                radial-gradient(circle 5.6cqw at 28% 25%, transparent 98%, black 100%),
+
+                    /* 1 */
+                radial-gradient(circle 6cqw at 45% 85%, transparent 98%, black 100%),
+
+                    /* NUMMER */
+                radial-gradient(circle 10.4cqw at 78% 72%, transparent 98%, black 100%);
 
         mask-composite: intersect;
     }
 
+    /* Teksten under osten */
+    .underOstTekst {
+        width: 100%;
+        font-size: 3cqw;
+        line-height: normal;
+        margin: 3cqw 0;
+    }
+
+    .boldTekst {
+        font-size: 4cqw;
+    }
+
+    .boldTekst-nummer {
+        font-size: 7cqw;
+    }
+
+    /* Osteanimation */
     .cheeseReveal {
         transform: translateY(-300px) scale(1.5) rotate(-180deg);
     }
@@ -533,25 +604,13 @@ footer h2 {
             transform: translateY(-300px) scale(1.5) rotate(-180deg);
         }
 
-        60% {
+        60%, 100% {
             opacity: 1;
-            transform: translateY(0) scale(1) rotate(330deg);
-        }
-
-        100% {
-            opacity: 1;
-            transform: translateY(0) scale(1) rotate(330deg);
+            transform: translateY(1cqw) translateX(4cqw) scale(1) rotate(330deg);
         }
     }
 
-    .underOstTekst {
-        font-size: 13px;
-    }
-
-    .boldTekst {
-        font-size: 17px;
-    }
-
+    /* Spin the wheel */
     #spinTheWheel {
         grid-template-columns: minmax(0, 1fr);
         padding: 20px;
@@ -582,6 +641,7 @@ footer h2 {
         max-width: 100%;
     }
 
+    /* Knapper */
     .de-to-knapper {
         flex-wrap: wrap;
         gap: 10px;
@@ -595,6 +655,7 @@ footer h2 {
         font-size: 16px;
     }
 
+    /* Resultat */
     #resultatText {
         font-size: 15px;
     }
@@ -603,6 +664,7 @@ footer h2 {
         font-size: 30px;
     }
 
+    /* Quotes */
     .quotes {
         flex-direction: column;
         align-items: center;
@@ -636,9 +698,11 @@ footer h2 {
         font-size: 12px;
     }
 
+    /* Footer */
     footer {
         width: 100%;
         align-items: center;
+        justify-content: center;
         flex-wrap: wrap;
         gap: 15px;
     }
