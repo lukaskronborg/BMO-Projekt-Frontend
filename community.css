@@ -367,11 +367,12 @@ footer h2 {
     }
 
     .bmoLogo {
-        position: static;
-        width: 80px;
-        height: 80px;
-        margin: 0;
-    }
+            position: static;
+            display: block;
+            width: 80px;
+            height: 80px;
+            margin: 10px auto;
+        }
 
     .hoved-overskrift {
         font-size: 40px;
